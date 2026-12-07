@@ -95,3 +95,6 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 <div allign="center">
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=LuanEngenheiroBA&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LuanEngenheiroBA&size_weight=0.5&count_weight=0.5)
+
+</div>
