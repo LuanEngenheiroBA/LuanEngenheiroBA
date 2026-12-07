@@ -90,11 +90,13 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 
 </div>
 
-## 📊 Estatísticas de GitHub
-
 <div align="center">
 
-![Estatísticas](https://SEU-PROJETO.vercel.app/api?username=LuanEngenheiroBA&show_icons=true&theme=cobalt&hide_border=true)
-![Linguagens](https://SEU-PROJETO.vercel.app/api/top-langs/?username=LuanEngenheiroBA&layout=compact&theme=cobalt&hide_border=true)
+### 📊 Estatísticas do GitHub
+
+<img src="./profile/stats.svg" alt="Estatísticas" />
+<img src="./profile/langs.svg" alt="Linguagens" />
+
+![Snake animation](https://raw.githubusercontent.com/LuanEngenheiroBA/LuanEngenheiroBA/output/github-contribution-grid-snake-dark.svg)
 
 </div>
