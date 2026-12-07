@@ -86,8 +86,7 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 
 ### 📊 Estatísticas do GitHub
 
-<img src="https://github-readme-stats.vercel.app/api?username=LuanEngenheiroBA&show_icons=true&theme=default&hide_border=true&title_color=1E63C7&icon_color=2E7D32&text_color=333333" alt="Estatísticas" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuanEngenheiroBA&layout=compact&hide_border=true&title_color=1E63C7&text_color=333333" alt="Linguagens" height="150" />
+
 
 ![Snake animation](https://raw.githubusercontent.com/LuanEngenheiroBA/LuanEngenheiroBA/output/github-contribution-grid-snake-dark.svg)
 
