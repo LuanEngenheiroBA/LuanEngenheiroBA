@@ -34,19 +34,9 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 
 ## 🚀 Projetos em Destaque
 
-<div align="center">
-
-<a href="https://github.com/LuanEngenheiroBA/Urna-Eletr-nica-AV3">
-  <img align="center" src="https://SEU-PROJETO.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=Urna-Eletr-nica-AV3&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Urna Eletrônica AV3" />
-</a>
-<a href="https://github.com/LuanEngenheiroBA/academy-infinity-math-ultimate">
-  <img align="center" src="https://SEU-PROJETO.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=academy-infinity-math-ultimate&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Academy Infinity Math Ultimate" />
-</a>
-<a href="https://github.com/LuanEngenheiroBA/nucleo-rendertech">
-  <img align="center" src="https://SEU-PROJETO.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=nucleo-rendertech&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Nucleo RenderTech" />
-</a>
-
-</div>
+- [Urna Eletrônica AV3](https://github.com/LuanEngenheiroBA/Urna-Eletr-nica-AV3)
+- [Academy Infinity Math Ultimate](https://github.com/LuanEngenheiroBA/academy-infinity-math-ultimate)
+- [Nucleo RenderTech](https://github.com/LuanEngenheiroBA/nucleo-rendertech)
 
 ---
 
@@ -81,14 +71,6 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 [![Gmail](https://img.shields.io/badge/Gmail-2E7D32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contatoengenheiroluangabriel@gmail.com)
 
 ---
-
-<div align="center">
-
-
-
-![Snake animation](https://raw.githubusercontent.com/LuanEngenheiroBA/LuanEngenheiroBA/output/github-contribution-grid-snake-dark.svg)
-
-</div>
 
 <div align="center">
 
