@@ -37,13 +37,13 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 <div align="center">
 
 <a href="https://github.com/LuanEngenheiroBA/Urna-Eletr-nica-AV3">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=Urna-Eletr-nica-AV3&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Urna Eletrônica AV3" />
+  <img align="center" src="https://SEU-PROJETO.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=Urna-Eletr-nica-AV3&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Urna Eletrônica AV3" />
 </a>
 <a href="https://github.com/LuanEngenheiroBA/academy-infinity-math-ultimate">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=academy-infinity-math-ultimate&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Academy Infinity Math Ultimate" />
+  <img align="center" src="https://SEU-PROJETO.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=academy-infinity-math-ultimate&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Academy Infinity Math Ultimate" />
 </a>
 <a href="https://github.com/LuanEngenheiroBA/nucleo-rendertech">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=nucleo-rendertech&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Nucleo RenderTech" />
+  <img align="center" src="https://SEU-PROJETO.vercel.app/api/pin/?username=LuanEngenheiroBA&repo=nucleo-rendertech&title_color=1E63C7&icon_color=2E7D32&text_color=333333&bg_color=FFFFFF&hide_border=true" alt="Nucleo RenderTech" />
 </a>
 
 </div>
@@ -85,8 +85,9 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 <div align="center">
 
 ### 📊 Estatísticas do GitHub
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=LuanEngenheiroBA_icons=true)
-<br/>
+
+<img src="https://SEU-PROJETO.vercel.app/api?username=LuanEngenheiroBA&show_icons=true&theme=default&hide_border=true&title_color=1E63C7&icon_color=2E7D32&text_color=333333" alt="Estatísticas" height="150" />
+<img src="https://SEU-PROJETO.vercel.app/api/top-langs/?username=LuanEngenheiroBA&layout=compact&hide_border=true&title_color=1E63C7&text_color=333333" alt="Linguagens" height="150" />
 
 ![Snake animation](https://raw.githubusercontent.com/LuanEngenheiroBA/LuanEngenheiroBA/output/github-contribution-grid-snake-dark.svg)
 
