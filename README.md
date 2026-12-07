@@ -32,11 +32,9 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 
 ---
 
-## 🚀 Projetos em Destaque
+## 📊 Estatísticas do Meu Github 
 
-- [Urna Eletrônica AV3](https://github.com/LuanEngenheiroBA/Urna-Eletr-nica-AV3)
-- [Academy Infinity Math Ultimate](https://github.com/LuanEngenheiroBA/academy-infinity-math-ultimate)
-- [Nucleo RenderTech](https://github.com/LuanEngenheiroBA/nucleo-rendertech)
+
 
 ---
 
@@ -74,10 +72,9 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 
 <div align="center">
 
-### 📊 Estatísticas do GitHub
 
-<img src="./profile/stats.svg" alt="Estatísticas" />
-<img src="./profile/langs.svg" alt="Linguagens" />
+
+
 
 ![Snake animation](https://raw.githubusercontent.com/LuanEngenheiroBA/LuanEngenheiroBA/output/github-contribution-grid-snake-dark.svg)
 
