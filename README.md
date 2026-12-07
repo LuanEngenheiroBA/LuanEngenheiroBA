@@ -85,8 +85,8 @@ Sou estudante de **Engenharia de Computação** na **Unijorge**, em Salvador (BA
 <div align="center">
 
 ### 📊 Estatísticas do GitHub
-
-
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=LuanEngenheiroBA_icons=true)
+<br/>
 
 ![Snake animation](https://raw.githubusercontent.com/LuanEngenheiroBA/LuanEngenheiroBA/output/github-contribution-grid-snake-dark.svg)
 
