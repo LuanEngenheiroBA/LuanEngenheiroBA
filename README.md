@@ -9,12 +9,6 @@
 ![](https://streak-stats.demolab.com/?user=LuanEngenheiroBA&theme=blue-green&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=LuanEngenheiroBA&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 <img src="./profile/acrade-contributions.svg" alt="Contribuições no GitHub" width="100%" />
-<div align="center">
-
-**🎮 Animação de Luan Gabriel**
-<sub>Gráfico de contribuições animado</sub>
-
-</div>
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=LuanEngenheiroBA&limit=5&theme=blue-green&combine_all_yearly_contributions=true)
